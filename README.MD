@@ -60,5 +60,5 @@ http://localhost:8080
 4. **Error Handling**  
    - ✅ **Success** → HTTP `200`  
    - ⚠️ **Client error** (invalid input) → HTTP `400`  
-   - ❌ **Missing resource** (banner/template not found) → HTTP `404`  
+   - ❌ **Client error** Mission resource (banner/template not found) → HTTP `404`  
    - 💥 **Server error** → HTTP `500`   
