@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	asciiart "asciiart/modification"
+	asciiart "asciiart/Functions"
 )
 
 func main() {
