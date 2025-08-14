@@ -7,8 +7,10 @@ import (
 )
 
 func GenerateASCII(input, banner string) (string, error) {
-	bannerFile := "banners/" +banner + ".txt"
+	bannerFile := "banners/" + banner + ".txt"
 
+	input = strings.ReplaceAll(input, "\r\n", "\n")
+	
 	if len(input) > 1000 {
 		return "", fmt.Errorf("max-length exceeded")
 	}
@@ -21,7 +23,8 @@ func GenerateASCII(input, banner string) (string, error) {
 		return "", fmt.Errorf("empty string")
 	}
 	banners := strings.Split(strings.ReplaceAll(string(fontData), "\r\n", "\n"), "\n")
-	textLines := strings.Split(strings.ReplaceAll(input, "\r\n", "\n"), "\n")
+
+	textLines := strings.Split(input, "\n")
 
 	result := ""
 
