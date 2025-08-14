@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascii Art Web</title>
+</head>
+
+<body id="body">
+    <h1>Ascii Art Web</h1>
+
+    <form action="/ascii-art" method="post">
+        <textarea name="text" placeholder="enter your text" rows="7" cols="50" maxlength="1000" required></textarea>
+        <br><br>
+        <tr>banner:</tr>
+
+        <select name="banner" required>
+            <option value="standard" selected>standard</option>
+            <option value="shadow">shadow</option>
+            <option value="thinkertoy">thinkertoy</option>
+
+        </select>
+        <br><br><br>
+        <button>Generate</button>
+    </form>
+    <pre>{{.}}</pre>
+</body>
+
+</html>
