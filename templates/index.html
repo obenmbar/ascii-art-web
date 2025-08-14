@@ -13,7 +13,7 @@
     <form action="/ascii-art" method="post">
         <textarea name="text" placeholder="enter your text" rows="7" cols="50" maxlength="1000" required></textarea>
         <br><br>
-        <tr>banner:</tr>
+        <tr>Banner:</tr>
 
         <select name="banner" required>
             <option value="standard" selected>standard</option>
@@ -24,7 +24,10 @@
         <br><br><br>
         <button>Generate</button>
     </form>
+    {{if.}}
+    <h3>RESULT: </h3>
     <pre>{{.}}</pre>
+ {{end}}
 </body>
 
 </html>
