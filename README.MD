@@ -17,8 +17,8 @@ It allows users to enter text, select a banner style (`standard`, `shadow`, or `
 
 1. **Clone the repository**  
 ```bash
-git clone <your-repository-url>
-cd <project-folder>
+git clone https://learn.zone01oujda.ma/git/bnomenja/ascii-art-web.git
+cd ascii-art-web
 ```
 
 2. **Run the server**  
