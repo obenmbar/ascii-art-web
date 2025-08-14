@@ -30,7 +30,7 @@ func Ascii(w http.ResponseWriter, r *http.Request) {
 	}
 	
 	if !allowedBanners[Banner] {
-		http.Error(w, "404 - Page Not Found", http.StatusNotFound)
+		http.Error(w, "404 - Not Found", http.StatusNotFound)
 		return
 	}
 
