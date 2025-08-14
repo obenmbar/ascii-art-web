@@ -5,6 +5,8 @@ import (
 	"text/template"
 )
 
+// Ascii handles POST requests to generate ASCII art from form input.  
+// Writes the result to the response or returns an HTTP error if processing fails.
 func Ascii(w http.ResponseWriter, r *http.Request) {
 	if r.Method != "POST" {
 		http.Error(w, "405 - Method Not Allowed", http.StatusMethodNotAllowed)
