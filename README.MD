@@ -8,8 +8,10 @@ It allows users to enter text, select a banner style (`standard`, `shadow`, or `
 
 ## 👥 Authors  
 -Othmane Benmbarek
+
 -BEMAMORY Loïc
--Mohamed Nouri 
+
+-Mohamed NOURI
 
 ---
 
