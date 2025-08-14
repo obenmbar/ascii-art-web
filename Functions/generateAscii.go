@@ -6,6 +6,8 @@ import (
 	"strings"
 )
 
+// GenerateASCII renders text into ASCII art using the given banner style.  
+// Returns the ASCII string, or an error if something goes wrong.
 func GenerateASCII(input, banner string) (string, error) {
 	bannerFile := "banners/" + banner + ".txt"
 
